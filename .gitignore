@@ -1,2 +1,35 @@
-.venv
+# Служебные файлы ОС
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python и Jupyter
+.venv/
+venv/
 __pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Локальные секреты и окружение
+.env
+.env.local
+
+# Промежуточные файлы сборки LaTeX (report/report.pdf НЕ исключается)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
