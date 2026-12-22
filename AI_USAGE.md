@@ -10,7 +10,7 @@
 | Параметр | Описание |
 | --- | --- |
 | **Сервис / инструмент** | Google Gemini |
-| **Модель и версия** | Актуальная веб-версия Google Gemini (точный внутренний идентификатор сборки пользователю не отображается) |
+| **Модель и версия** | Актуальная веб-версия Google Gemini|
 | **Период использования** | Декабрь 2026 г. |
 | **Решаемые задачи** | Структурирование и стилистическое редактирование текста итогового отчёта по материалам команды (`analysis/theory.md`, `data/processed/*.csv`, `software/src/`); подготовка исходной разметки LaTeX (`report/main.tex`, `report/references.bib`); составление навигационной документации репозитория (`README.md`, `data/README.md`, `analysis/README.md`, `software/README.md`, `media/video_registry.md`, `report/README.md`, `analysis/experiment_plan.md`); генерация поясняющей схемы установки (`report/figures/setup_scheme.png`) по фактической конфигурации стенда. |
 | **Затронутые материалы** | `report/main.tex`, `report/references.bib`, `report/report.pdf`, `report/README.md`, `report/figures/setup_scheme.png`, `README.md`, `AI_USAGE.md`, `data/README.md`, `data/experiments.csv`, `analysis/README.md`, `analysis/experiment_plan.md`, `software/README.md`, `media/video_registry.md`. |
